@@ -1,0 +1,12 @@
+pandas
+numpy
+yfinance
+scikit-learn
+xgboost
+matplotlib
+streamlit
+plotly
+transformers
+torch
+tqdm
+python-docx
